@@ -1,0 +1,116 @@
+:root {
+  --purple-primary: #8a5fc9;
+  --purple-dark: #5f3d94;
+  --purple-light: #f2ecfa;
+  --purple-accent: #c9a8f5;
+}
+
+body {
+  background: linear-gradient(to bottom right, #f7f2fd, #ede2fa);
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.navbar-purple {
+  background-color: var(--purple-dark) !important;
+}
+
+.btn-purple {
+  background-color: var(--purple-primary);
+  border-color: var(--purple-primary);
+  color: white;
+}
+.btn-purple:hover {
+  background-color: var(--purple-dark);
+  border-color: var(--purple-dark);
+  color: white;
+}
+
+.btn-outline-purple {
+  border-color: var(--purple-primary);
+  color: var(--purple-primary);
+  background-color: transparent;
+}
+.btn-outline-purple:hover {
+  background-color: var(--purple-light);
+  color: var(--purple-dark);
+}
+
+.btn-outline-light-purple {
+  border-color: white;
+  color: white;
+  background-color: transparent;
+}
+.btn-outline-light-purple:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  color: white;
+}
+
+.event-card {
+  border: 1px solid var(--purple-accent);
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(90, 40, 150, 0.08);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.event-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(90, 40, 150, 0.15);
+}
+
+.event-card .card-title {
+  color: var(--purple-dark);
+  font-weight: 600;
+}
+
+.badge-type {
+  background-color: var(--purple-accent);
+  color: var(--purple-dark);
+}
+
+.badge-full {
+  background-color: #e8a5c2;
+  color: #5f1f3d;
+}
+
+.badge-favourited {
+  background-color: #ffd76e;
+  color: #6b4c00;
+}
+
+.auth-card {
+  max-width: 420px;
+  margin: 80px auto;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(90, 40, 150, 0.15);
+  border: 1px solid var(--purple-accent);
+}
+
+.brand-heading {
+  color: var(--purple-dark);
+  font-weight: 700;
+}
+
+.sidebar-purple {
+    width: 230px;
+    min-width: 230px;
+    background-color: var(--purple-dark);
+}
+
+.sidebar-link {
+    display: block;
+    padding: 10px 14px;
+    border-radius: 8px;
+    color: rgba(255, 255, 255, 0.85);
+    text-decoration: none;
+    font-size: 0.92rem;
+}
+
+.sidebar-link:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white;
+}
+
+.sidebar-link.active {
+    background-color: var(--purple-primary);
+    color: white;
+    font-weight: 600;
+}
