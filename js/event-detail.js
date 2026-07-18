@@ -4,6 +4,12 @@ const eventId = new URLSearchParams(window.location.search).get("id");
 let currentEvent = null;
 let myFavourites = [];
 
+document.getElementById("welcomeText").textContent = `Hi, ${Session.getDisplayName()}!`;
+document.getElementById("signOutBtn").addEventListener("click", () => {
+    Session.clear();
+    window.location.href = "login.html";
+});
+
 async function loadDetail() {
   try {
     const [event, myProfile] = await Promise.all([

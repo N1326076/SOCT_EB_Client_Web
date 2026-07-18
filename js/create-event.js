@@ -1,4 +1,9 @@
 Session.requireLogin();
+document.getElementById("welcomeText").textContent = `Hi, ${Session.getDisplayName()}!`;
+document.getElementById("signOutBtn").addEventListener("click", () => {
+    Session.clear();
+    window.location.href = "login.html";
+});
 
 const urlParams = new URLSearchParams(window.location.search);
 const isEditMode = urlParams.get("mode") === "edit";

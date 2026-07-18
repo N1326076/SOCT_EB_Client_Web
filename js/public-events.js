@@ -1,3 +1,9 @@
+document.getElementById("welcomeText").textContent = `Hi, ${Session.getDisplayName()}!`;
+document.getElementById("signOutBtn").addEventListener("click", () => {
+    Session.clear();
+    window.location.href = "login.html";
+});
+
 document.getElementById("searchBtn").addEventListener("click", runSearch);
 document.getElementById("queryInput").addEventListener("keypress", (e) => {
   if (e.key === "Enter") runSearch();
