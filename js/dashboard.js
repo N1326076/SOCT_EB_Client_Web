@@ -37,20 +37,20 @@ async function loadAllEvents() {
 }
 
 async function runSearch() {
-  hideStatus();
-  const params = {
-    keyword: document.getElementById("keywordInput").value,
-    venue: document.getElementById("venueInput").value,
-    type: document.getElementById("typeSelect").value,
-    fromDate: document.getElementById("fromDateInput").value,
-    toDate: document.getElementById("toDateInput").value,
-  };
-  try {
-    const events = await Api.searchEvents(params);
-    renderEvents(events);
-  } catch (err) {
-    showStatus("Search failed: " + err.message);
-  }
+    hideStatus();
+    const params = {
+        keyword: document.getElementById("keywordInput").value,
+        venue: document.getElementById("venueInput").value,
+        type: document.getElementById("typeSelect").value,
+        fromDate: DateUtils.toServerDate(document.getElementById("fromDateInput").value),
+        toDate: DateUtils.toServerDate(document.getElementById("toDateInput").value),
+    };
+    try {
+        const events = await Api.searchEvents(params);
+        renderEvents(events);
+    } catch (err) {
+        showStatus("Search failed: " + err.message);
+    }
 }
 
 function renderEvents(events) {
